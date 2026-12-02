@@ -156,9 +156,29 @@
       <div class="flex items-center gap-4">
         <a class="hidden sm:block font-mono text-xs text-muted hover:text-dark transition-colors" href="tel:+17202667784">(720) 266-7784</a>
         <a class="bg-black text-white px-5 py-2 text-xs font-mono uppercase tracking-wider hover:bg-neutral-800 transition-colors" href="https://app.acuityscheduling.com/schedule.php?owner=40415952">Book Now</a>
+<button type="button" class="md:hidden inline-flex items-center justify-center w-10 h-10 border border-border text-dark" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false" data-menu-toggle>
+<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+</button>
       </div>
     </div>
-  </header>
+  <nav id="mobile-menu" class="md:hidden hidden border-t border-border bg-white max-h-[calc(100vh-5rem)] overflow-y-auto" aria-label="Mobile navigation">
+<div class="px-6 py-2 flex flex-col text-base">
+<a class="py-3 border-b border-border" href="/">Home</a>
+<a class="py-3 border-b border-border" href="pricing.html">Prices</a>
+<a class="py-3 border-b border-border" href="passport-photos-aurora-co.html">Passport Photos Aurora</a>
+<a class="py-3 border-b border-border" href="passport-photos-denver.html">Passport Photos Denver</a>
+<a class="py-3 border-b border-border" href="baby-passport-photos.html">Baby Passport Photos</a>
+<a class="py-3 border-b border-border" href="visa-photos.html">Visa Photos</a>
+<a class="py-3 border-b border-border" href="india-oci-visa-photos.html">India OCI</a>
+<a class="py-3 border-b border-border" href="canada-passport-photos.html">Canada</a>
+<a class="py-3 border-b border-border" href="china-visa-photos.html">China</a>
+<a class="py-3 border-b border-border" href="green-card-uscis-photos.html">Green Card / USCIS</a>
+<a class="py-3 border-b border-border" href="/#faq">FAQ</a>
+<a class="py-3 border-b border-border" href="/#location">Location &amp; Hours</a>
+<a class="py-4 font-mono text-sm" href="tel:+17202667784">Call (720) 266-7784</a>
+</div>
+</nav>
+</header>
 
   <main class="pt-20">
     <section class="max-w-4xl mx-auto px-6 pt-20 pb-16 border-b border-border">
@@ -292,5 +312,14 @@
       <span>© 2026 F STOP STUDIO LLC.</span>
     </div>
   </footer>
+<script>
+document.querySelectorAll('[data-menu-toggle]').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var menu = document.getElementById('mobile-menu');
+    var open = menu.classList.toggle('hidden') === false;
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+});
+</script>
 </body>
 </html>

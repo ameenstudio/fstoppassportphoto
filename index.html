@@ -74,7 +74,7 @@
 <!-- Minimal Header -->
 <header class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b border-border">
 <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
-<a class="flex items-center gap-3 tracking-tight group" href="#">
+<a class="flex items-center gap-3 tracking-tight group" href="/">
 <!-- <span class="font-mono text-xs tracking-widest font-semibold uppercase border border-dark px-2 py-0.5">F STOP</span> -->
 <span>
   <img src="Asset 4.png" alt="F Stop" style="width: 100px; height: auto;">
@@ -94,8 +94,28 @@
 <a class="bg-black text-white px-5 py-2 text-xs font-mono uppercase tracking-wider hover:bg-neutral-800 transition-colors" href="https://app.acuityscheduling.com/schedule.php?owner=40415952">
           Book NOW
         </a>
+<button type="button" class="md:hidden inline-flex items-center justify-center w-10 h-10 border border-border text-dark" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false" data-menu-toggle>
+<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+</button>
 </div>
 </div>
+<nav id="mobile-menu" class="md:hidden hidden border-t border-border bg-white max-h-[calc(100vh-5rem)] overflow-y-auto" aria-label="Mobile navigation">
+<div class="px-6 py-2 flex flex-col text-base">
+<a class="py-3 border-b border-border" href="/">Home</a>
+<a class="py-3 border-b border-border" href="pricing.html">Prices</a>
+<a class="py-3 border-b border-border" href="passport-photos-aurora-co.html">Passport Photos Aurora</a>
+<a class="py-3 border-b border-border" href="passport-photos-denver.html">Passport Photos Denver</a>
+<a class="py-3 border-b border-border" href="baby-passport-photos.html">Baby Passport Photos</a>
+<a class="py-3 border-b border-border" href="visa-photos.html">Visa Photos</a>
+<a class="py-3 border-b border-border" href="india-oci-visa-photos.html">India OCI</a>
+<a class="py-3 border-b border-border" href="canada-passport-photos.html">Canada</a>
+<a class="py-3 border-b border-border" href="china-visa-photos.html">China</a>
+<a class="py-3 border-b border-border" href="green-card-uscis-photos.html">Green Card / USCIS</a>
+<a class="py-3 border-b border-border" href="/#faq">FAQ</a>
+<a class="py-3 border-b border-border" href="/#location">Location &amp; Hours</a>
+<a class="py-4 font-mono text-sm" href="tel:+17202667784">Call (720) 266-7784</a>
+</div>
+</nav>
 </header>
 <main class="pt-20">
 <!-- Hero Section -->
@@ -658,4 +678,13 @@
 </div>
 </div>
 </footer>
+<script>
+document.querySelectorAll('[data-menu-toggle]').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var menu = document.getElementById('mobile-menu');
+    var open = menu.classList.toggle('hidden') === false;
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+});
+</script>
 </body></html>
